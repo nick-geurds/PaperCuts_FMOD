@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{609d9890-9e50-4be4-83fa-c798e53445ec}">
+		<property name="assetPath">
+			<value>Trident 03 Stab.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1493877551020408</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{db9c7560-128d-424b-b8d3-ed42751d8ab4}</destination>
+		</relationship>
+	</object>
+</objects>

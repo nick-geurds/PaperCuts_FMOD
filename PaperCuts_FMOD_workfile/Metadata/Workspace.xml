@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{49ecaca4-029d-43c5-a595-1043dc8f0740}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../../../../Hku/Jaar 2/Periode4/PaperCuts/PaperCuts/FmodBank</value>
+		</property>
 		<relationship name="masterEventFolder">
 			<destination>{1eb29315-6702-47ce-a737-e60ca6524b29}</destination>
 		</relationship>
