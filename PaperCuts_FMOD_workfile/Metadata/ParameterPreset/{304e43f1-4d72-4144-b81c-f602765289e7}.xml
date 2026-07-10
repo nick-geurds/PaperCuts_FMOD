@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="ParameterPreset" id="{304e43f1-4d72-4144-b81c-f602765289e7}">
 		<property name="name">
-			<value>SurfaceType_Test</value>
+			<value>SurfaceType</value>
 		</property>
 		<relationship name="folder">
 			<destination>{be88d575-f843-4ce0-842e-0e87aaa250d7}</destination>

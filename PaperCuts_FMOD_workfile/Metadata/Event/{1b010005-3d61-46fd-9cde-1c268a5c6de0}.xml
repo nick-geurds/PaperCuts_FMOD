@@ -2,13 +2,13 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{1b010005-3d61-46fd-9cde-1c268a5c6de0}">
 		<property name="name">
-			<value>Test</value>
+			<value>HeavyAttackTest</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{1eb29315-6702-47ce-a737-e60ca6524b29}</destination>
+			<destination>{dc00e021-af91-4f06-b14f-4756931a6efd}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{a3d5f0e7-1183-4c2a-8b79-718f3f0a693a}</destination>
@@ -32,7 +32,7 @@
 			<destination>{1ff28b35-41c2-4a31-95c7-3d1243cb507c}</destination>
 		</relationship>
 		<relationship name="banks">
-			<destination>{cc40f34d-3152-4e99-9896-eab8f6cbccc2}</destination>
+			<destination>{4454d731-4ef9-4b04-8fae-6cf9d3f0871e}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixer" id="{a3d5f0e7-1183-4c2a-8b79-718f3f0a693a}">

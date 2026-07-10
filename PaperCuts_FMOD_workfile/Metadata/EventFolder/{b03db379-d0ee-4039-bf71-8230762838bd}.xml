@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{b03db379-d0ee-4039-bf71-8230762838bd}">
+		<property name="name">
+			<value>LightAttacks</value>
+		</property>
+		<relationship name="folder">
+			<destination>{7046ee1c-649f-48c2-8849-48c755eab33f}</destination>
+		</relationship>
+	</object>
+</objects>
