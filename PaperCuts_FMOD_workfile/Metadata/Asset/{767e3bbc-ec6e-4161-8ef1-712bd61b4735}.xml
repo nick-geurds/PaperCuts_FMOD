@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{767e3bbc-ec6e-4161-8ef1-712bd61b4735}">
+		<property name="assetPath">
+			<value>Trow away tests/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{db9c7560-128d-424b-b8d3-ed42751d8ab4}</destination>
+		</relationship>
+	</object>
+</objects>

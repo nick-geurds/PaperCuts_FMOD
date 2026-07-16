@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{cba419e7-8f8e-4abc-b0dc-a76417ec5b48}">
+		<property name="name">
+			<value>ReverbTime</value>
+		</property>
+		<relationship name="folder">
+			<destination>{be88d575-f843-4ce0-842e-0e87aaa250d7}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{037c9b9a-ff37-4e68-869b-e432c11f3198}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{037c9b9a-ff37-4e68-869b-e432c11f3198}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
