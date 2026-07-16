@@ -12,6 +12,9 @@
 		</relationship>
 	</object>
 	<object class="GameParameter" id="{259a6c63-850c-41a0-a90a-9b23b7d840cf}">
+		<property name="maximum">
+			<value>6</value>
+		</property>
 		<property name="initialValue">
 			<value>0</value>
 		</property>

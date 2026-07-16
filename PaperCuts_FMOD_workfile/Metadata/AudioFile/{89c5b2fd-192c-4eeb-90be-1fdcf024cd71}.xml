@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{89c5b2fd-192c-4eeb-90be-1fdcf024cd71}">
 		<property name="assetPath">
-			<value>Trident 01 Miss Whoosh.wav</value>
+			<value>Trow away tests/Trident 01 Miss Whoosh.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

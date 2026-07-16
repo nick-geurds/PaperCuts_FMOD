@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9432981f-e380-47b5-a005-9eb7fde52e65}">
+		<property name="assetPath">
+			<value>Trow away tests/Samurai Sword 04.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1493877551020408</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{db9c7560-128d-424b-b8d3-ed42751d8ab4}</destination>
+		</relationship>
+	</object>
+</objects>

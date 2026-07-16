@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{15f272e6-c599-4520-8e61-8028fbf74b70}">
 		<property name="assetPath">
-			<value>Trident 02 Hit.wav</value>
+			<value>Trow away tests/Trident 02 Hit.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
